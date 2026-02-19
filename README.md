@@ -32,7 +32,7 @@ Creates `dist/` folder ready for deployment.
    git add .
    git commit -m "Initial configurator"
    git branch -M main
-   git remote add origin https://github.com/kenpopaul/configurator.git
+   git remote add origin https://github.com/kenpopaul/configurator-app.git
    git push -u origin main
    ```
 
@@ -50,8 +50,8 @@ Creates `dist/` folder ready for deployment.
    - Source: `gh-pages` branch
    - Save
 
-5. **Your configurator will be live at:**
-   `https://YOUR_USERNAME.github.io/configurator/`
+5. **Configurator will be live at:**
+   `https://kenpopaul.github.io/configurator-app/`
 
 ## 🔄 Update After Changes
 
